@@ -1,6 +1,6 @@
 ---
 keys: &keys
-  - age1w25xrwp4207snq0nr7ext6slkph3n5zw0u6t358k46p7v9zx0udstxpw5c # gcleroux
+  - age1yubikey1qfvn5twkzuygk46gtqr3sxzzjugm2wfmltqdxsa23lrf96ffnpqecdlfegf # gcleroux
 
 creation_rules:
   - path_regex: github_token
